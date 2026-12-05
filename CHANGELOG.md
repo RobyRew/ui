@@ -4,9 +4,9 @@ Versions are git tags (`npm i github:RobyRew/ui#vX.Y.Z`). While the package is
 0.x the minor digit is the breaking one: a 0.4 app may need the notes below
 before it moves from 0.3.
 
-## 0.5.0 — unreleased
+## 0.5.0 — 2026-12-05
 
-Pre-releases: `v0.5.0-rc.1` (2026-11-19).
+Pre-releases: `v0.5.0-rc.1` (2026-11-19), `v0.5.0-rc.2` (2026-11-21).
 
 Additive: no class, prop, event or token from 0.4 was renamed or removed. The
 "Check" list below is what an app may notice.
